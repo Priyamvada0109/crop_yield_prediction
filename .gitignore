@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+tempCodeRunnerFile.py
+venv/
+.venv/
+env/
+
+India Agriculture Crop Production.csv
+crop_yield.csv
+MP_only_yearwise_sorted.csv
+
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.pdf
+
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
+
+.env
+.env.*
+*.log
+*.tmp
